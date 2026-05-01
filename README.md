@@ -12,6 +12,8 @@ It predicts student marks based on study hours using **Gradient Descent optimiza
 👉 https://ai-marks-predictor-alazy2v7tdstpfdqmaqc5y.streamlit.app
 
 ---
+## 🔗 GitHub Repository
+👉 https://github.com/Kajal1810-spec/ai-marks-predictor
 
 ## 🚀 Features
 
