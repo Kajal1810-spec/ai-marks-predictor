@@ -1,286 +1,140 @@
-\# 📊 AI Marks Predictor using Gradient Descent
+# 📊 AI Marks Predictor using Gradient Descent
 
+## 🎓 Project Overview
 
+This project demonstrates the application of **Vector Calculus (Gradient)** in Machine Learning.
+It predicts student marks based on study hours using **Gradient Descent optimization**.
 
-\## 🎓 Project Overview
+---
 
+## 🌐 Live Demo
 
+👉 https://ai-marks-predictor-alazy2v7tdstpfdqmaqc5y.streamlit.app
 
-This project demonstrates the application of \*\*Vector Calculus (Gradient)\*\* in a real-world machine learning problem.
+---
 
-We developed an interactive AI-based system that predicts student marks based on study hours using \*\*Gradient Descent optimization\*\*.
+## 🚀 Features
 
+* 📥 Input study hours
+* 🎯 Predict marks in real-time
+* 📈 Best fit line visualization
+* 📉 Error reduction graph
+* 📊 Dataset display
+* ⚙️ Adjustable learning rate & iterations
 
+---
 
-\---
+## 🧠 Concepts Used
 
+* Gradient Descent
+* Linear Regression
+* Mean Squared Error
+* Vector Calculus (Gradient)
 
+---
 
-\## 🚀 Features
-
-
-
-\* 📥 User input (Study Hours)
-
-\* 🎯 Real-time prediction of marks
-
-\* 📈 Best fit line visualization
-
-\* 📉 Error reduction graph
-
-\* 📊 Dataset display
-
-\* ⚙️ Adjustable learning rate and iterations
-
-\* 🌐 Interactive web app using Streamlit
-
-
-
-\---
-
-
-
-\## 🧠 Concepts Used
-
-
-
-\* Vector Calculus (Gradient)
-
-\* Gradient Descent Optimization
-
-\* Linear Regression
-
-\* Mean Squared Error (Loss Function)
-
-
-
-\---
-
-
-
-\## 📐 Mathematical Model
-
-
+## 📐 Mathematical Model
 
 Linear Equation:
-
 y = mx + c
 
+Loss Function:
+Mean Squared Error (MSE)
 
-
-Gradient Descent Update Rule:
-
+Gradient Descent Update:
 θ = θ − α ∇J(θ)
 
+---
 
+## ⚙️ Algorithm
 
-Where:
+1. Initialize m and c
+2. Predict output
+3. Calculate error
+4. Compute gradients
+5. Update parameters
+6. Repeat until error minimizes
 
+---
 
+## 💻 Technologies Used
 
-\* θ → model parameters (m, c)
+* Python
+* NumPy
+* Pandas
+* Matplotlib
+* Streamlit
 
-\* α → learning rate
+---
 
-\* J(θ) → loss function
+## 📊 Dataset
 
+* File: `student_scores.csv`
+* Columns:
 
+  * Hours → Study hours
+  * Scores → Marks
 
-\---
+---
 
+## ▶️ How to Run
 
+1. Open terminal
+2. Navigate to project folder
+3. Run:
 
-\## ⚙️ Algorithm
+```bash
+python -m streamlit run app.py
+```
 
+4. Open browser:
 
+```
+http://localhost:8501
+```
 
-1\. Initialize parameters (m, c)
+---
 
-2\. Predict output using y = mx + c
+## 📸 Output
 
-3\. Calculate error (MSE)
+* Interactive UI
+* Predicted marks
+* Graph visualization
+* Error convergence
 
-4\. Compute gradients
+---
 
-5\. Update parameters using gradient descent
+## 🎯 Applications
 
-6\. Repeat until error minimizes
+* Machine Learning
+* AI Systems
+* Data Prediction
+* Optimization Problems
 
+---
 
+## 🏁 Conclusion
 
-\---
+This project shows how Gradient Descent is used to minimize error and improve predictions in machine learning.
 
+---
 
+## 🔮 Future Scope
 
-\## 💻 Technologies Used
+* Use larger datasets
+* Improve accuracy
+* Extend to multiple variables
+* Deploy as web application
 
+---
 
+## 👩‍💻 Developed By
 
-\* Python
+Kajal Thakkar
+Team: Track Techies
 
-\* NumPy
+---
 
-\* Pandas
+## ⭐ Note
 
-\* Matplotlib
-
-\* Streamlit
-
-
-
-\---
-
-
-
-\## 📊 Dataset
-
-
-
-\* Source: Kaggle (Student Scores Dataset)
-
-\* File: `student\_scores.csv`
-
-\* Columns:
-
-
-
-&#x20; \* Hours → Study hours
-
-&#x20; \* Scores → Marks
-
-
-
-\---
-
-
-
-\## ▶️ How to Run the Project
-
-
-
-1\. Open terminal
-
-2\. Navigate to project folder:
-
-
-
-&#x20;  ```
-
-&#x20;  cd OneDrive\\Desktop\\Gradient\_Project
-
-&#x20;  ```
-
-3\. Run the app:
-
-
-
-&#x20;  ```
-
-&#x20;  python -m streamlit run app.py
-
-&#x20;  ```
-
-4\. Open browser:
-
-
-
-&#x20;  ```
-
-&#x20;  http://localhost:8501
-
-&#x20;  ```
-
-
-
-\---
-
-
-
-\## 📸 Output
-
-
-
-\* Interactive UI with slider input
-
-\* Predicted marks display
-
-\* Graphs showing model performance
-
-\* Error reduction over iterations
-
-
-
-\---
-
-
-
-\## 🎯 Applications
-
-
-
-\* Machine Learning models
-
-\* AI systems
-
-\* Data prediction
-
-\* Optimization problems
-
-
-
-\---
-
-
-
-\## 🏁 Conclusion
-
-
-
-This project successfully demonstrates how \*\*Gradient Descent\*\*, a core concept of vector calculus, is used in machine learning to minimize error and improve model accuracy.
-
-
-
-\---
-
-
-
-\## 🔮 Future Scope
-
-
-
-\* Use larger datasets
-
-\* Improve prediction accuracy
-
-\* Extend to multi-variable models
-
-\* Deploy as a web application
-
-
-
-\---
-
-
-
-\## 👩‍💻 Developed By
-
-
-
-\* Kajal Thakkar and team
-
-
-
-
-
-\---
-
-
-
-\## ⭐ Note
-
-
-
-This project is created for academic purposes to understand the practical application of vector calculus in AI and machine learning.
-
-
-
+This project is created for academic purposes to demonstrate the real-world use of vector calculus in AI.
